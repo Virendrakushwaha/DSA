@@ -67,7 +67,7 @@ class User {
 
 }
 
-abstract class  Split{
+abstract class Split{
     private User user;
     private Double amount;
 
